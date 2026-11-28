@@ -1,7 +1,7 @@
 # To-Do List
 > **A simple extension to have a built-in Todo List.**
 
-![To-Do List.png](To-Do%20List.png)
+<img src="To-Do%20List.png" alt="To-Do List" width="300">
 
 ## Installation
 1. Clone the repo: 
