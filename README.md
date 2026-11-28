@@ -10,7 +10,7 @@ git clone https://github.com/DOXI-dev/Todolist.git
 ```
 2. Open Chrome and navigate to `chrome://extensions`.
 3. Enable **Developer mode**.
-4Click **Load unpacked** and select the folder.
+4. Click **Load unpacked** and select the folder.
 
 ## License and notes
 MIT License
