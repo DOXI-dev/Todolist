@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "To-Do List",
+  "version": "1.0",
+  "description": "A simple extension to have a built-in Todo List.",
+  "permissions": ["storage"],
+  "icons": {
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icon128.png"
+    }
+  }
+}

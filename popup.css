@@ -1,0 +1,28 @@
+body {
+    width: 370px;
+    height: 400px;
+}
+
+.title {
+    padding: 15px;
+    color: #0671d1;
+    box-shadow: 0 15px 10px -20px #000000;
+}
+
+.todolist {
+    height: 100%;
+    overflow-y: auto;
+    padding: 15px;
+}
+
+.add {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1;
+}
+
+input[type="checkbox"] {
+    cursor: pointer;
+    vertical-align: middle;
+}
