@@ -12,7 +12,5 @@ git clone https://github.com/DOXI-dev/Todolist.git
 3. Enable **Developer mode**.
 4. Click **Load unpacked** and select the folder.
 
-## License and notes
-MIT License
-
+## Notes
 Made this project to have a very simple To-Do List, didn't find any in the Chrome Web Store.
